@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d20">
+  <meta name="description" content="SnapSave — a sleek video saver for videos you have permission to download.">
+  <title>SnapSave 3D</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SnapSave home"><span class="brand-mark">S</span><span>snap<span class="brand-accent">save</span></span></a>
+    <nav><a href="#how">How it works</a><a href="#privacy">Privacy</a></nav>
+    <button id="installBtn" class="install-btn" hidden>＋ Install app</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> YOUR VIDEO TOOLKIT</div>
+      <h1>Save the moments.<br><span>Keep them close.</span></h1>
+      <p class="subtitle">A clean, fast video saver for public videos and direct video links you’re allowed to download.</p>
+
+      <section class="panel" aria-label="Video downloader">
+        <div class="panel-head"><div><span class="panel-icon">↓</span><strong>Video downloader</strong></div><span class="secure">● PRIVATE BY DESIGN</span></div>
+        <label for="videoUrl">Paste a video URL</label>
+        <div class="url-row">
+          <input id="videoUrl" type="url" placeholder="https://example.com/video.mp4" autocomplete="url">
+          <button id="pasteBtn" class="paste-btn" type="button">Paste</button>
+        </div>
+        <div class="hint">Works with direct video-file links (such as .mp4 or .webm). A Snapchat share page is not itself a direct video file.</div>
+        <button id="previewBtn" class="primary-btn" type="button"><span>Preview video</span><span>↗</span></button>
+        <div id="status" class="status" role="status" aria-live="polite">Ready when you are.</div>
+        <div id="previewWrap" class="preview-wrap" hidden>
+          <video id="preview" controls playsinline></video>
+          <div class="preview-actions"><span id="fileLabel">Video preview</span><button id="downloadBtn" class="download-btn" type="button">↓ Download video</button></div>
+        </div>
+      </section>
+      <div class="trust-row"><span>✦ No account needed</span><span>✦ Mobile friendly</span><span>✦ Installable PWA</span></div>
+    </section>
+
+    <section class="features" id="how">
+      <article class="feature-card"><div class="feature-icon">⚡</div><h3>Simple workflow</h3><p>Paste a direct video link, preview it, then save it to your device.</p></article>
+      <article class="feature-card"><div class="feature-icon">▣</div><h3>Made for every screen</h3><p>Responsive layout for phones, tablets, laptops and desktop browsers.</p></article>
+      <article class="feature-card"><div class="feature-icon">◈</div><h3>Install like an app</h3><p>Add SnapSave to your Home Screen where your browser supports PWA installation.</p></article>
+    </section>
+    <section class="privacy" id="privacy"><span class="privacy-icon">⌑</span><div><h3>Respect privacy and ownership</h3><p>Only download videos you own or have permission to save. This starter app does not bypass Snapchat login, privacy settings, DRM, or access restrictions. Snapchat share links need a separately authorized integration and may not be downloadable.</p></div></section>
+  </main>
+  <footer>SNAPSAVE 3D <span>•</span> Built for the web</footer>
+  <script src="app.js"></script>
+</body>
+</html>
